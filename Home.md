@@ -1,6 +1,6 @@
 Welcome to the onhwp wiki!
 
-[https://www.dropbox.com/s/p25k8r9vnc58xgx/Final%20Project%20Documentation%20OExpress.pdf?dl=0](Final Project Documentation OExpress.pdf)
+[Final Documentation for OExpress](https://www.dropbox.com/s/p25k8r9vnc58xgx/Final%20Project%20Documentation%20OExpress.pdf?dl=0)
 
 <b>Microsoft Solutions Developer / Interactive Website Designer</b> <br>                                                 <i>Codefusion Communications, Toronto ON                         1997 - 2000</i><br>
 <ul>
